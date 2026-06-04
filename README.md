@@ -1,6 +1,6 @@
 # OpenHTML Skills
 
-OpenHTML Skills 是一组面向 Codex 的演示文稿制作工作流技能，把一次 HTML 演示稿拆成四个阶段：
+OpenHTML Skills 是一组面向 Codex/Claude code等agent工具的演示文稿HTML格式的PPT的制作工作流技能，把一次 HTML 演示稿拆成四个阶段：
 
 1. `openhtml-brainstorm`：结构化追问，产出头脑风暴确认清单。
 2. `openhtml-structure`：逐页确认布局、文字和素材规范。
@@ -40,22 +40,6 @@ Use $openhtml-wireframe to create a complete previewable HTML visual draft from 
 Use $openhtml-export to generate missing images, fill them into the HTML draft, verify preview, and export PDF when confirmed.
 ```
 
-## 校验
-
-仓库内置基础校验：
-
-```bash
-./scripts/validate.sh
-```
-
-校验内容包括：
-
-- 每个 skill 是否包含 `SKILL.md`。
-- frontmatter 是否包含 `name` 和 `description`。
-- skill 名称是否与目录名一致。
-- 是否残留常见本机绝对路径、token、secret 等敏感信息。
-
-如果本机存在 Codex 官方 `quick_validate.py`，脚本会自动调用它做额外校验。
 
 ## 仓库结构
 
@@ -71,24 +55,6 @@ openhtml-skills/
 │   └── validate.sh
 ├── LICENSE
 └── README.md
-```
-
-## 发布到 GitHub
-
-```bash
-cd openhtml-skills
-git init
-git add .
-git commit -m "Initial OpenHTML skills release"
-gh repo create openhtml-skills --public --source=. --remote=origin --push
-```
-
-如果没有安装或登录 GitHub CLI，也可以在 GitHub 创建空仓库后执行：
-
-```bash
-git remote add origin git@github.com:<your-name>/openhtml-skills.git
-git branch -M main
-git push -u origin main
 ```
 
 ## License
