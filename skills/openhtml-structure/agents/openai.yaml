@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenHTML Structure"
+  short_description: "逐页确认 presentation 的布局文字和素材规范"
+  default_prompt: "Use $openhtml-structure to turn my brainstorm confirmation into a page-by-page presentation structure."

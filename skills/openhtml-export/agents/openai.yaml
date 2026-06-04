@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenHTML Export"
+  short_description: "生成缺口图片回填 HTML 稿件并按确认导出 PDF"
+  default_prompt: "Use $openhtml-export to generate missing images, fill them into the HTML draft, verify preview, and export PDF when confirmed."
