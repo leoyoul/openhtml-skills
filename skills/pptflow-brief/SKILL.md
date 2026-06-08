@@ -1,15 +1,15 @@
 ---
-name: openhtml-brainstorm
-description: OpenHTML演示文稿制作第一阶段。通过深度追问理清演示主题、受众、特征，输出确认清单HTML文档（仅用于阅读，风格配色待后续阶段确定）后移交openhtml-structure。
+name: pptflow-brief
+description: HTML PPT演示文稿制作第一阶段。通过深度追问理清演示主题、受众、目标和边界，输出整体方案确认清单 HTML 文档（仅用于阅读，风格配色待后续阶段确定）后移交pptflow-layout。
 ---
 
-# openhtml-brainstorm — 头脑风暴阶段
+# pptflow-brief — 整体方案阶段
 
-通过深度追问理清演示文稿的核心要素，输出确认清单HTML文档，移交openhtml-structure。
+通过深度追问理清演示文稿的核心要素，输出整体方案确认清单 HTML 文档，移交pptflow-layout。
 
 ## 核心理念
 
-**内容优先**：本阶段只理清内容，不涉及任何视觉风格、配色方案。所有视觉决策（包括配色、字体、布局风格）留到openhtml-structure阶段确定。
+**内容优先**：本阶段只理清内容，不涉及任何视觉风格、配色方案。所有视觉决策（包括配色、字体、布局风格）留到pptflow-layout阶段确定。
 **HTML阅读稿**：输出的HTML仅用于阅读排版，内容和格式与Markdown完全一致，不做任何视觉设计。
 **追问无限制**：问题数量无上限，直到所有细节清晰。
 
@@ -59,7 +59,7 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 
 **原则：每获得一个回答，立即分析是否需要追问，不要一次性问多个问题。**
 
-**注意：本阶段不讨论任何配色、风格、字体等视觉元素。所有视觉决策留到openhtml-structure阶段。**
+**注意：本阶段不讨论任何配色、风格、字体等视觉元素。所有视觉决策留到pptflow-layout阶段。**
 
 追问方向参考（不按顺序，根据对话自然展开）：
 
@@ -113,7 +113,7 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 执行方式：主动创建文件，直接写入
 
 ```
-{项目名}_brainstorm.html
+{项目名}_brief.html
 ```
 
 **重要：输出的HTML仅用于阅读排版，内容和格式与Markdown完全一致，不做任何视觉设计。配色、风格、字体等由后续阶段决定。**
@@ -125,7 +125,7 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 文档格式如下（Markdown格式，转为HTML后内容完全一致）：
 
 ```markdown
-# 演示头脑风暴确认清单
+# 演示整体方案确认清单
 
 ## 1. 主题与目的
 - **核心主题**：<一句话描述>
@@ -194,7 +194,7 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{项目名} - 头脑风暴确认清单</title>
+  <title>{项目名} - 整体方案确认清单</title>
   <style>
     /* 极简样式，仅用于阅读，不做任何视觉设计 */
     body {
@@ -234,7 +234,7 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 
 当所有维度都已确认，呈现完整文档内容：
 
-> 所有细节已确认。以下是完整的头脑风暴确认清单，请逐项核对。
+> 所有细节已确认。以下是完整的整体方案确认清单，请逐项核对。
 >
 > [HTML文档内容预览]
 >
@@ -242,10 +242,10 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 >
 > 确认后文档将保存为：
 > ```
-> {文件名}_brainstorm.html
+> {文件名}_brief.html
 > ```
 >
-> **注意：配色、风格、字体等视觉决策将在openhtml-structure阶段确定。**
+> **注意：配色、风格、字体等视觉决策将在pptflow-layout阶段确定。**
 
 ---
 
@@ -264,9 +264,9 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 
 满足退出标准后，告知用户：
 
-> 头脑风暴完成。确认清单已保存为HTML阅读稿。
+> 整体方案完成。确认清单已保存为HTML阅读稿。
 >
-> **下一步请明确要求使用 `openhtml-structure`**
+> **下一步请明确要求使用 `pptflow-layout`**
 >
 > 在此阶段将确定：
 > - 配色方案与视觉风格
@@ -274,5 +274,5 @@ description: OpenHTML演示文稿制作第一阶段。通过深度追问理清�
 > - 整体设计基调
 >
 > ```
-> 下一阶段请明确要求使用 `openhtml-structure`
+> 下一阶段请明确要求使用 `pptflow-layout`
 > ```

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTFlow Final"
+  short_description: "生成缺口图片回填 HTML PPT 草稿并按确认导出 PDF"
+  default_prompt: "Use $pptflow-final to generate missing images, fill them into the HTML draft, verify preview, and export PDF when confirmed."

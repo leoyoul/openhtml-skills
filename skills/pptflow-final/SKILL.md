@@ -1,23 +1,23 @@
 ---
-name: openhtml-export
-description: OpenHTML演示文稿制作第四阶段：衔接openhtml-wireframe视觉稿，先确认本机可用的生图skill、CLI或MCP能力；如缺失则询问用户。随后按素材缺口AI提示词表批量生图，回填到对应HTML页面，本地预览验证并询问用户是否满意；用户满意后提醒可转PDF，若用户决定转PDF，则将整套HTML页面导出为PDF。
+name: pptflow-final
+description: HTML PPT演示文稿制作第四阶段：衔接 pptflow-draft 草稿，先确认本机可用的生图skill、CLI或MCP能力；如缺失则询问用户。随后按素材缺口AI提示词表批量生图，回填到对应HTML页面，本地预览验证并询问用户是否满意；用户满意后提醒可转PDF，若用户决定转PDF，则将整套HTML页面导出为PDF。
 ---
 
-# openhtml-export — 最终交付阶段
+# pptflow-final — 最终交付阶段
 
-本阶段只做最后交付：确认生图能力、生成缺口图片、回填视觉稿、验证预览、按用户确认导出PDF。不要重新做结构设计或整体视觉风格决策；这些应在 `openhtml-wireframe` 阶段完成。
+本阶段只做最后交付：确认生图能力、生成缺口图片、回填 HTML PPT 草稿、验证预览、按用户确认导出PDF。不要重新做结构设计或整体视觉风格决策；这些应在 `pptflow-draft` 阶段完成。
 
 ## 前置条件
 
-- 已完成 `openhtml-wireframe` 视觉稿。
+- 已完成 `pptflow-draft` 草稿。
 - 已有素材缺口AI提示词表，至少包含：页码、图片位置、提示词、建议比例。
 - 已有可预览HTML文件。
 
-如缺少提示词表或HTML文件，先向用户索要或回到 `openhtml-wireframe` 补齐。
+如缺少提示词表或HTML文件，先向用户索要或回到 `pptflow-draft` 补齐。
 
 ## 强制开场：确认生图能力
 
-开始生图前，先用类似brainstorm的简短问答确认本机可用的生图能力：
+开始生图前，先用类似头脑风暴的简短问答确认本机可用的生图能力：
 
 - 是否已有可用的生图 skill，例如 `mmx-cli`、`imagegen` 或其他本机技能。
 - 是否已有可用的生图 MCP/server/API。
@@ -32,7 +32,7 @@ description: OpenHTML演示文稿制作第四阶段：衔接openhtml-wireframe�
 ## 工作流
 
 ```
-[读取wireframe HTML与素材缺口提示词表]
+[读取 draft HTML与素材缺口提示词表]
 → [确认本机生图skill/CLI/MCP]
 → [按提示词表批量生成图片]
 → [检查图片尺寸、清晰度、风格一致性]
@@ -45,7 +45,7 @@ description: OpenHTML演示文稿制作第四阶段：衔接openhtml-wireframe�
 
 ## 生图执行规则
 
-1. 严格按 `openhtml-wireframe` 输出的缺口提示词表生成图片。
+1. 严格按 `pptflow-draft` 输出的缺口提示词表生成图片。
 2. 每张图命名要稳定，建议：`p{页码}_{用途}_{序号}.{jpg/png}`。
 3. 图片比例必须匹配表格中的建议比例；封面/整页图常用 `16:9`，设备图常用 `4:3` 或 `1:1`。
 4. 不要生成真实机构logo、官方徽标或容易误导为真实授权的标识；logo必须来自用户或素材库。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTFlow Brief"
+  short_description: "通过结构化追问创建 HTML PPT brief 确认清单"
+  default_prompt: "Use $pptflow-brief to clarify my HTML PPT topic and create a brief confirmation HTML."

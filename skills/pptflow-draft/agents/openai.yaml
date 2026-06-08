@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTFlow Draft"
+  short_description: "把 layout 确认稿实现为可预览 HTML PPT 草稿"
+  default_prompt: "Use $pptflow-draft to create a previewable HTML PPT draft from my layout document."

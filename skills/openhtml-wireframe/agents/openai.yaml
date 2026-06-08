@@ -1,4 +1,0 @@
-interface:
-  display_name: "OpenHTML Wireframe"
-  short_description: "把 structure 确认稿实现为可预览 HTML 视觉稿"
-  default_prompt: "Use $openhtml-wireframe to create a complete previewable HTML visual draft from my structure document."

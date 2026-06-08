@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPTFlow Layout"
+  short_description: "逐页确认 HTML PPT 的布局文字和素材规范"
+  default_prompt: "Use $pptflow-layout to turn my brief into a page-by-page HTML PPT layout."

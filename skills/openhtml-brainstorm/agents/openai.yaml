@@ -1,4 +1,0 @@
-interface:
-  display_name: "OpenHTML Brainstorm"
-  short_description: "通过结构化追问创建 presentation brainstorm 确认清单"
-  default_prompt: "Use $openhtml-brainstorm to clarify my presentation topic and create a brainstorm confirmation HTML."
